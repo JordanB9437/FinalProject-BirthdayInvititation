@@ -1,4 +1,5 @@
 import java.util.Scanner;
+import java.util.Calendar;
 public class HonorsProject{
 public static void main(String[] args) {
 
@@ -11,11 +12,22 @@ String userInput;
 
 //Jamison: Parameter variables for printInvitation().
 		
-		String guest;
-		String host;
-		String location;
-		String dressCode;
-		String contact;
+String guest;
+String host;
+String location;
+String dressCode;
+String contact;
+
+//Jamison: Adding calendar object
+
+Calendar cal = Calendar.getInstance();
+
+int setYear;
+int setMonth;
+int setDay;
+int setHour;
+int setMinute;
+
 
 //Jordan: working on if statements
 
