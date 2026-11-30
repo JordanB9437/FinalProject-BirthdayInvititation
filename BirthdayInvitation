@@ -77,38 +77,39 @@ age = currentYear - birthYear;
 		else if(userInput == "December"){
 			december();
 		}
+		
+		// Consume the leftover newline from nextInt() and next()
+		input.nextLine();
 
 		System.out.println("Enter the host's name: ");
-		host = input.next();
-		
+		host = input.nextLine();
+
 		System.out.println("Enter the party date: ");
-		String date = input.next();
-		
+		String date = input.nextLine();
+
 		System.out.println("Enter the party time: ");
-		String time = input.next();
-		
+		String time = input.nextLine();
+
 		System.out.println("Enter the party location: ");
-		location = input.next();
-		
+		location = input.nextLine();
+
 		System.out.println("Enter the dress code: ");
-		dressCode = input.next();
-		
-		System.out.println("Enter your contact information so the s can contact you: ");
-		contact = input.next();
+		dressCode = input.nextLine();
+
+		System.out.println("Enter your contact information so the guests can contact you: ");
+		contact = input.nextLine();
 
 		System.out.println("Now, let's make your invitation! Type one guest name per time to create it. Type \"STOP\" to stop the program.");
 
 		System.out.println("Enter your guest's name: ");
-		guest = input.next();
+		guest = input.nextLine();
 		
-		while (!guest.equals("STOP")) {
-			printInvitation(guest, host, age, date, time, location, dressCode, contact);
-			
-			System.out.print("Enter your guest's name: ");
-			guest = input.next();
-			
-			guest = guest.toUpperCase(); //to test the while condition
-		}	
+		while (!guest.equalsIgnoreCase("STOP")) {
+		    printInvitation(guest, host, age, date, time, location, dressCode, contact);
+
+		    System.out.print("Enter your guest's name: ");
+		    guest = input.nextLine();
+		}
 	
 	}
   
@@ -273,6 +274,10 @@ public static void printMonth(String name, int[][] days) {
 
 public static void printInvitation (String guest, String host, int age, String date, String time, String location, String dressCode, String contact) {
 
+		if (guest.isEmpty()) {
+        return;
+		}
+		
 		guest = guest.substring(0, 1).toUpperCase() 
 		       + guest.substring(1).toLowerCase();
 		
@@ -297,7 +302,7 @@ public static void printInvitation (String guest, String host, int age, String d
 		
 		
 		System.out.printf("%nDate: %s", date);
-		System.out.printf("%nTime: %d", time);
+		System.out.printf("%nTime: %s", time);
 		System.out.printf("%nLocation: %s", location);		
 		System.out.printf("%nDress Code: %s", dressCode);
 		
