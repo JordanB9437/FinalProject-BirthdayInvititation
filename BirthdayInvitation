@@ -237,3 +237,49 @@ public static void printMonth(String name, int[][] days) {
     }
 }
 }
+
+//ALICE: print invitation:
+
+public static void printInvitation (String guest, String host, int age, int date, int time, String location, String dressCode, String contact) {
+
+		guest = guest.substring(0, 1).toUpperCase() 
+		       + guest.substring(1).toLowerCase();
+		
+		String styling = "===================================";
+		String isTurning = "is turning";
+		int length = (styling.length() - (host.length() + isTurning.length()+5))/2; 
+		
+		System.out.printf("%nDear %s,", guest);
+		System.out.printf("%n%s%n", styling);
+		
+		for (int i = 0; i <= length; i++ ) {
+			System.out.print(" ");
+		}
+		
+		System.out.printf("%s is turning %d!", host, age);
+		
+		for (int i = 0; i <= length; i++ ) {
+			System.out.print(" ");
+		}
+		
+		System.out.printf("%n%s%n", styling);
+		
+		
+		System.out.printf("%nDate: %d", date);
+		System.out.printf("%nTime: %d", time);
+		System.out.printf("%nLocation: %s", location);		
+		System.out.printf("%nDress Code: %s", dressCode);
+		
+		System.out.printf("%nGet ready for a day full of fun, laughter, food, and unforgettable memories!");
+		System.out.printf("%nWe hope to see you there! %nConfirm your presence by contacting me:");
+		
+		System.out.printf("%n%s%n", contact);
+		
+		System.out.println();
+		
+		
+	} 
+
+}
+
+	
