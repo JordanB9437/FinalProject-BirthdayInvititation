@@ -41,42 +41,43 @@ int setMinute;
 //Jamison: added age calculation
 age = currentYear - birthYear;
 
-		if(userInput == "January"){
-			january();
-		}
-		else if(userInput == "Febuary"){
-			february();
-		}
-		else if(userInput == "March"){
-			march();
-		}
-		else if(userInput == "April"){
-			april();
-		}
-		else if(userInput == "May"){
-			may();
-		}
-		else if(userInput == "June"){
-			june();
-		}
-		else if(userInput == "July"){
-			july();
-		}
-		else if(userInput == "August"){
-			august();
-		}
-		else if(userInput == "September"){
-			september();
-		}
-		else if(userInput == "October"){
-			october();
-		}
-		else if(userInput == "November"){
-			november();
-		}
-		else if(userInput == "December"){
-			december();
-		}
+			if(userInput.equalsIgnoreCase("January")){
+					january();
+				}
+				else if(userInput.equalsIgnoreCase("February")){
+					february();
+				}
+				else if(userInput.equalsIgnoreCase("March")){
+					march();
+				}
+				else if(userInput.equalsIgnoreCase("April")){
+					april();
+				}
+				else if(userInput.equalsIgnoreCase("May")){
+					may();
+				}
+				else if(userInput.equalsIgnoreCase("June")){
+					june();
+				}
+				else if(userInput.equalsIgnoreCase("July")){
+					july();
+				}
+				else if(userInput.equalsIgnoreCase("August")){
+					august();
+				}
+				else if(userInput.equalsIgnoreCase("September")){
+					september();
+				}
+				else if(userInput.equalsIgnoreCase("October")){
+					october();
+				}
+				else if(userInput.equalsIgnoreCase("November")){
+					november();
+				}
+				else if(userInput.equalsIgnoreCase("December")){
+					december();
+				}
+			System.out.println("They are turning " + age + " years old.");
 		
 		// Consume the leftover newline from nextInt() and next()
 		input.nextLine();
