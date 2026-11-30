@@ -99,7 +99,7 @@ age = currentYear - birthYear;
 		System.out.println("Enter your guest's name: ");
 		guest = input.next();
 		
-		while (guest != "STOP") {
+		while (!guest.equals("STOP")) {
 			printInvitation(guest, host, age, date, time, location, dressCode, contact);
 			
 			System.out.print("Enter your guest's name: ");
