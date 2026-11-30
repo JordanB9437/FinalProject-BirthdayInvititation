@@ -78,6 +78,19 @@ age = currentYear - birthYear;
 			december();
 		}
 
+System.out.println("Enter your guest's name: ");
+		String guest = input.nextLine();
+		
+		while (guest != "STOP") {
+			printInvitation(ADD THE ARGUMENTS );
+			
+			System.out.print("Enter your guest's name: ");
+			guest = input.nextLine();
+			
+			guest = guest.toUpperCase(); //to test the while condition
+		}	
+	
+	}
   
 }
 
