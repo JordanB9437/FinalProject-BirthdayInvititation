@@ -93,9 +93,11 @@ age = currentYear - birthYear;
 		System.out.println("Enter the dress code: ");
 		dressCode = input.next();
 		
-		System.out.println("Enter your contact information so the guests can contact you: ");
+		System.out.println("Enter your contact information so the s can contact you: ");
 		contact = input.next();
-		
+
+		System.out.println("Now, let's make your invitation! Type one guest name per time to create it. Type \"STOP\" to stop the program.");
+
 		System.out.println("Enter your guest's name: ");
 		guest = input.next();
 		
