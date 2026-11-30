@@ -1,6 +1,6 @@
 import java.util.Scanner;
 import java.util.Calendar;
-public class HonorsProject{
+public class BirthdayInvitation{
 public static void main(String[] args) {
 
 //Jamison: adding variables
@@ -78,11 +78,29 @@ age = currentYear - birthYear;
 			december();
 		}
 
-System.out.println("Enter your guest's name: ");
-		String guest = input.nextLine();
+		System.out.println("Enter the host's name: ");
+		host = input.next();
+		
+		System.out.println("Enter the party date: ");
+		String date = input.next();
+		
+		System.out.println("Enter the party time: ");
+		String time = input.next();
+		
+		System.out.println("Enter the party location: ");
+		location = input.next();
+		
+		System.out.println("Enter the dress code: ");
+		dressCode = input.next();
+		
+		System.out.println("Enter your contact information so the guests can contact you: ");
+		contact = input.next();
+		
+		System.out.println("Enter your guest's name: ");
+		guest = input.next();
 		
 		while (guest != "STOP") {
-			printInvitation(ADD THE ARGUMENTS );
+			printInvitation(guest, host, age, date, time, location, dressCode, contact);
 			
 			System.out.print("Enter your guest's name: ");
 			guest = input.nextLine();
@@ -92,7 +110,6 @@ System.out.println("Enter your guest's name: ");
 	
 	}
   
-}
 
 
 public static void printIntro(){
@@ -248,12 +265,11 @@ public static void printMonth(String name, int[][] days) {
         };
         printMonth("December 2026", j);
     }
-}
-}
+
 
 //ALICE: print invitation:
 
-public static void printInvitation (String guest, String host, int age, int date, int time, String location, String dressCode, String contact) {
+public static void printInvitation (String guest, String host, int age, String date, String time, String location, String dressCode, String contact) {
 
 		guest = guest.substring(0, 1).toUpperCase() 
 		       + guest.substring(1).toLowerCase();
@@ -278,7 +294,7 @@ public static void printInvitation (String guest, String host, int age, int date
 		System.out.printf("%n%s%n", styling);
 		
 		
-		System.out.printf("%nDate: %d", date);
+		System.out.printf("%nDate: %s", date);
 		System.out.printf("%nTime: %d", time);
 		System.out.printf("%nLocation: %s", location);		
 		System.out.printf("%nDress Code: %s", dressCode);
