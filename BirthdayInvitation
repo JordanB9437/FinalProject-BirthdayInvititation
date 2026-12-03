@@ -9,7 +9,7 @@ import java.util.Calendar;
 * Our Birthday Invitation Creator is a java centered problem that helps users create birthday invitations.
 * As it calculates the birthday person’s age, displays a calendar for their birth month, and allows users to display invitations for multiple guests. 
 * This program  utilizes methods, arrays, loops, conditionals, and user input to organize and print the invitations. 
-/*
+*/
 
 public class BirthdayInvitation{
 public static void main(String[] args) {
